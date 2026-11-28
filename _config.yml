@@ -16,7 +16,7 @@ timezone:
 
 title: "Bayram Zengin – DevOps & 3D" # the main title
 
-tagline: A text-focused Jekyll theme # it will display as the subtitle
+tagline: Senior DevOps & Cloud Engineer | 3D Artist # it will display as the subtitle
 
 description: >- # used by seo meta and the atom feed
   "DevOps & Cloud Engineer (AWS, Terraform, Kubernetes) and 3D artist. Writing about infrastructure, automation, and the creative side of tech."
@@ -35,13 +35,13 @@ twitter:
 social:
   # Change to your full name.
   # It will be displayed as the default author of the posts and the copyright owner in the Footer
-  name: your_full_name
-  email: example@domain.com # change to your email address
+  name: Bayram Zengin
+  email: bazengin@hotmail.com # change to your email address
   fediverse_handle: # fill in your fediverse handle. E.g. "@username@domain.com"
   links:
     # The first element serves as the copyright owner's link
-    - https://twitter.com/username # change to your Twitter homepage
-    - https://github.com/username # change to your GitHub homepage
+    - https://www.linkedin.com/in/bayram-zengin-0a4005152/ # change to your Twitter homepage
+    - https://github.com/benzengin # change to your GitHub homepage
     # Uncomment below to add more social links
     # - https://www.facebook.com/username
     # - https://www.linkedin.com/in/username
