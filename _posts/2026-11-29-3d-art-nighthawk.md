@@ -1,6 +1,6 @@
 ---
 title: "3D Art: The Nighthawk"
-date: 2026-11-29 10:00:00 +0100
+date: 2026-11-28 10:00:00 +0100
 categories: [Art, 3D]
 tags: [3d, blender, art]
 image: "/assets/img/hawk.jpg"
