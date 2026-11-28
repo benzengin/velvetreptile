@@ -2,7 +2,7 @@
 title: "Kubernetes Troubleshooting: Pods Restarting Frequently"
 date: 2026-11-28 12:00:00 +0100
 categories: [Tech, Kubernetes]
-tags: [kubernetes, devops, troubleshooting]
+tags: ["kubernetes", "devops", "troubleshooting"]
 ---
 
 We’ve all been there: You deploy a pod, it starts, and seconds later it’s in `CrashLoopBackOff`. You check the logs, but they’re empty or cryptic. 
