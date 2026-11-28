@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Chirpy Starter
 
 [![Gem Version](https://img.shields.io/gem/v/jekyll-theme-chirpy)][gem]&nbsp;
@@ -37,3 +38,7 @@ This work is published under [MIT][mit] License.
 [chirpy]: https://github.com/cotes2020/jekyll-theme-chirpy/
 [CD]: https://en.wikipedia.org/wiki/Continuous_deployment
 [mit]: https://github.com/cotes2020/chirpy-starter/blob/master/LICENSE
+=======
+# velvetreptile
+I’m Bayram, a Senior DevOps & Cloud Engineer with 13+ years of hands-on project experience. I specialize in AWS, Terraform, Kubernetes, CI/CD, and cloud-native architectures. This blog is where I document what I learn – from troubleshooting Kubernetes pods to designing scalable AWS infrastructure. Outside of work, I’m a 3D artist. What sounds like a hobby is actually a technical playground: orchestrating render jobs, managing compute resources, and automating pipelines. Sometimes the two worlds overlap more than you’d think.
+>>>>>>> fd5d1954d2e9d57aef1c65413f792ac277514c2c
