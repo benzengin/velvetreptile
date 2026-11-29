@@ -1,6 +1,6 @@
 ---
 title: "AWS SAA in Practice: IAM – The Foundation of Everything"
-date: 2026-11-30 10:00:00 +0100
+date: 2026-11-29 10:00:00 +0100
 categories: [Tech, AWS]
 ---
 
