@@ -22,3 +22,7 @@ Was für viele nach einem rein künstlerischen Hobby klingt, ist für mich eine 
 Ich bin derzeit auf der Suche nach einer spannenden DevOps- oder Cloud-Engineering-Rolle im Raum **Zürich / Schweiz**. Ich freue mich darauf, meine Erfahrung in ein innovatives Team einzubringen und gleichzeitig meine Kenntnisse (z. B. durch die AWS-Zertifizierung) weiter zu vertiefen.
 
 **[Lies meinen Blog](/velvetreptile/blog/)** oder **[vernetze dich mit mir auf LinkedIn](https://www.linkedin.com/in/bayram-zengin-0a4005152/)**.
+
+
+### 🎨 Meine 3D-Galerie
+Ich habe über 350 3D-Kreationen erstellt. Schau sie dir in meiner [Galerie](/velvetreptile/gallery/) an.

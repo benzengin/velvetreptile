@@ -3,7 +3,7 @@ layout: page
 title: "3D Gallery"
 permalink: /gallery/
 icon: fas fa-images
-order: 5
+
 ---
 
 
