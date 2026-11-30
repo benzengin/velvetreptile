@@ -1,4 +1,4 @@
----
+--
 layout: page
 title: "3D Gallery"
 permalink: /gallery/
@@ -13,11 +13,12 @@ Hier ist eine Auswahl meiner 3D-Designs und Rendering-Experimente.
   {% for image in site.static_files %}
     {% if image.path contains 'assets/img/3d' %}
       <div class="gallery-item">
-        <img src="{{ site.baseurl }}{{ image.path }}" alt="3D Art" loading="lazy">
+        <img src="/velvetreptile{{ image.path }}" alt="3D Art" loading="lazy">
       </div>
     {% endif %}
   {% endfor %}
 </div>
+
 
 
 <style>
