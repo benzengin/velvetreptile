@@ -26,3 +26,8 @@ Ich bin derzeit auf der Suche nach einer spannenden DevOps- oder Cloud-Engineeri
 
 ### 🎨 Meine 3D-Galerie
 Ich habe über 350 3D-Kreationen erstellt. Schau sie dir in meiner [Galerie](/velvetreptile/gallery/) an.
+### Connect with me
+- [LinkedIn](https://www.linkedin.com/in/bayram-zengin-0a4005152/)
+- [GitHub](https://github.com/benzengin)
+- [Twitter / X](https://twitter.com/VelvetReptile)
+- [Instagram](https://instagram.com/velvet_reptile)
