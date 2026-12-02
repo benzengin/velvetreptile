@@ -188,7 +188,7 @@ ansible app_servers -m command -a "cat /var/www/html/index.html"
 | `lineinfile`/`blockinfile` | Nur **Teile** einer bestehenden Datei ändern |
 
 ### Troubleshooting
-
+{% raw %}
 | Problem | Ursache / Lösung |
 |---|---|
 | `Could not find or access 'x.j2'` | Datei nicht in `templates/` bzw. falscher Pfad |
@@ -198,7 +198,7 @@ ansible app_servers -m command -a "cat /var/www/html/index.html"
 | Ausgabe enthält leere Zeilen | `{%- ... -%}` verwenden |
 | Geschweifte Klammern sollen wörtlich erscheinen | `{% raw %} ... {% endraw %}` verwenden |
 | Task meldet immer `changed` | Ausdruck im Template ändert sich bei jedem Lauf (z. B. Zeitstempel) |
-
+{% endraw %}
 ---
 
 ## Tag 93 – Ansible-Bedingungen
