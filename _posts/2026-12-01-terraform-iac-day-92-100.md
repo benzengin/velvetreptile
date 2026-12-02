@@ -3,7 +3,7 @@ title: "Terraform IaC – Tag 92 bis 100: Jinja2, Bedingungen, VPC, Security Gro
 date: 2026-12-01
 tags: [terraform, aws, iac, ansible, jinja2, vpc, ec2, iam, dynamodb, cloudwatch, devops]
 ---
-
+{% raw %}
 # Terraform IaC – Tag 92 bis 100
 
 Dieser Artikel fasst den letzten Kursabschnitt **Terraform IaC** zusammen und dient als Nachschlagewerk. Er beginnt mit zwei Ansible-Themen (**Jinja2-Templates** und **Bedingungen**, Tag 92–93) und führt dann in **Terraform** auf **AWS** ein (Tag 94–100). Er baut auf **Ansible Automation (Tag 85–91)** auf.
@@ -46,7 +46,6 @@ Die Reihe im Überblick:
 ## Tag 92 – Jinja2-Templates mit Ansible
 
 Mit dem Modul **`ansible.builtin.template`** werden Dateien aus **Vorlagen** erzeugt. Vorlagen bestehen aus normalem Text und **Jinja2-Ausdrücken**, die Ansible beim Ausführen mit Variablen und Facts ersetzt. So erhält jeder Host seine eigene Konfiguration.
-{% raw %}
 ### Syntax
 
 | Syntax | Bedeutung |
@@ -55,7 +54,6 @@ Mit dem Modul **`ansible.builtin.template`** werden Dateien aus **Vorlagen** erz
 | `{% ... %}` | Anweisung (Schleife, Bedingung) |
 | `{# ... #}` | Kommentar (erscheint nicht im Ergebnis) |
 | `{{ var \| filter }}` | Filter anwenden |
-{% endraw %}
 ### Einfaches Beispiel
 
 `templates/index.html.j2`:
@@ -188,7 +186,6 @@ ansible app_servers -m command -a "cat /var/www/html/index.html"
 | `lineinfile`/`blockinfile` | Nur **Teile** einer bestehenden Datei ändern |
 
 ### Troubleshooting
-{% raw %}
 | Problem | Ursache / Lösung |
 |---|---|
 | `Could not find or access 'x.j2'` | Datei nicht in `templates/` bzw. falscher Pfad |
@@ -198,7 +195,6 @@ ansible app_servers -m command -a "cat /var/www/html/index.html"
 | Ausgabe enthält leere Zeilen | `{%- ... -%}` verwenden |
 | Geschweifte Klammern sollen wörtlich erscheinen | `{% raw %} ... {% endraw %}` verwenden |
 | Task meldet immer `changed` | Ausdruck im Template ändert sich bei jedem Lauf (z. B. Zeitstempel) |
-{% endraw %}
 ---
 
 ## Tag 93 – Ansible-Bedingungen
@@ -1951,3 +1947,4 @@ VPC
 Der letzte Abschnitt schließt den Bogen von **Konfigurationsmanagement** zu **Infrastruktur als Code**. In Ansible machen **Jinja2-Templates** (Tag 92) und **Bedingungen** (Tag 93) Playbooks flexibel und systemübergreifend nutzbar. Mit **Terraform** wird die gesamte Cloud-Umgebung beschreibbar und reproduzierbar: **VPC** (Tag 94) und **Security Groups** (Tag 95) bilden das Netzwerk, **EC2** (Tag 96) liefert die Server, **IAM** (Tag 97, 99) regelt Zugriffe nach dem Prinzip der minimalen Rechte, **private Subnetze** (Tag 98) schützen Anwendungen, und **CloudWatch** (Tag 100) überwacht das Ergebnis.
 
 Über alle 100 Tage zieht sich ein gemeinsamer Faden: vom einzelnen Linux-Befehl über Git, Docker, Kubernetes und Jenkins bis zu Ansible und Terraform. Das Ziel ist stets **Automatisierung, Wiederholbarkeit und Nachvollziehbarkeit**. Alles liegt als **Code in Git**, wird **automatisch geprüft und ausgerollt**, **abgesichert** (Secrets, minimale Rechte) und **überwacht**. Wer diesen Grundsätzen folgt, kann Systeme zuverlässig betreiben und bei Problemen **systematisch** nach Status, Logs, Konfiguration und Abhängigkeiten suchen.
+{% endraw %}
