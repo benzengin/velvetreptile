@@ -46,7 +46,7 @@ Die Reihe im Überblick:
 ## Tag 92 – Jinja2-Templates mit Ansible
 
 Mit dem Modul **`ansible.builtin.template`** werden Dateien aus **Vorlagen** erzeugt. Vorlagen bestehen aus normalem Text und **Jinja2-Ausdrücken**, die Ansible beim Ausführen mit Variablen und Facts ersetzt. So erhält jeder Host seine eigene Konfiguration.
-
+{% raw %}
 ### Syntax
 
 | Syntax | Bedeutung |
@@ -55,7 +55,7 @@ Mit dem Modul **`ansible.builtin.template`** werden Dateien aus **Vorlagen** erz
 | `{% ... %}` | Anweisung (Schleife, Bedingung) |
 | `{# ... #}` | Kommentar (erscheint nicht im Ergebnis) |
 | `{{ var \| filter }}` | Filter anwenden |
-
+{% endraw %}
 ### Einfaches Beispiel
 
 `templates/index.html.j2`:
