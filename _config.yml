@@ -239,4 +239,6 @@ jekyll-archives:
 
 include:
   - assets/img/3d
-
+    
+liquid:
+  error_mode: warn
