@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Part 3: EKS Access Control (IAM & RBAC) and Production Ingress with ALB, TLS & ExternalDNS"
-date: 2026-12-03 10:00:00 +0100
+date: 2026-12-03 08:00:00 +0100
 categories: [AWS, Terraform, Kubernetes, DevOps]
 tags: [aws, eks, iam, rbac, alb, ingress, external-dns, tls, terraform]
 description: "A comprehensive architectural guide and technical reference for securing Amazon EKS access using IAM Roles, Groups, EKS Access Entries, and Kubernetes RBAC, followed by production Layer-7 traffic routing with the AWS Load Balancer Controller, ACM TLS, and ExternalDNS."
