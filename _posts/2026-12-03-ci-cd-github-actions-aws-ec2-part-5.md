@@ -1,6 +1,6 @@
 ---
 title: "CI/CD & Automatisierung: CI, GitHub Actions, AWS EC2 & CD"
-date: 2026-12-03 11:15:00 +0100
+date: 2026-12-03 10:15:00 +0100
 categories: [DevOps, Kurs-Notizen]
 tags: [cicd, github-actions, aws-ec2, docker, automation, devops]
 mermaid: true
