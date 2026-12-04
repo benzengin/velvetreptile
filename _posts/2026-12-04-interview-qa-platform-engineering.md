@@ -6,7 +6,7 @@ categories: [Tech, Career]
 
 Preparing for a technical interview in the German public sector can be challenging. It’s not just about knowing Kubernetes – it’s about understanding security clearances (SÜ2), working with legacy systems, and proving that you can take over an existing platform safely.
 
-I have an upcoming interview for a Platform Engineering role. To prepare, I’ve compiled this comprehensive guide covering both the **L1 (Screening)** and **L2 (Technical Deep-Dive)** phases, focusing on DevOps, Kubernetes, OpenShift, and the specific requirements of the public sector.
+I have an upcoming interview for a Platform Engineering role at a global IT service provider. To prepare, I’ve compiled this comprehensive guide covering both the **L1 (Screening)** and **L2 (Technical Deep-Dive)** phases, focusing on DevOps, Kubernetes, OpenShift, and the specific requirements of the public sector.
 
 ---
 
@@ -16,8 +16,8 @@ I have an upcoming interview for a Platform Engineering role. To prepare, I’ve
 ### 1. Tell me about yourself and your experience.
 **Answer:** I am a Senior DevOps & Cloud Engineer with over 25 years of IT experience and 13 years specializing in DevOps and Cloud Transformation. My core focus is on Kubernetes, OpenShift, and Infrastructure as Code using Terraform and Ansible. I have worked in highly regulated environments like Credit Suisse in Zürich, where I architected a large-scale AKS platform for 60,000+ users.
 
-### 2. Why are you interested in this specific role at Capgemini?
-**Answer:** I am looking for a role that combines high-level architecture with hands-on platform engineering. The opportunity to manage Kubernetes and OpenShift environments for a public sector client perfectly aligns with my skills in automation, security, and platform stability. Capgemini's global scale and focus on digital transformation are also very appealing.
+### 2. Why are you interested in this specific role?
+**Answer:** I am looking for a role that combines high-level architecture with hands-on platform engineering. The opportunity to manage Kubernetes and OpenShift environments for a public sector client perfectly aligns with my skills in automation, security, and platform stability. The global scale and focus on digital transformation of the hiring company are also very appealing.
 
 ### 3. What are your salary expectations?
 **Answer:** Based on my experience and the current market for Senior DevOps/Platform Engineers in Germany, I am looking for a salary in the range of [Insert your actual desired range, e.g., 85k - 95k EUR]. I am open to discussing the total package, including benefits and remote work arrangements.
