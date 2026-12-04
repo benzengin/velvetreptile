@@ -1,6 +1,6 @@
 ---
 title: "L1-Interview & Übergabe im öffentlichen Sektor: Checkliste, STAR-Antworten & Fragen"
-date: 2026-12-04 13:00:00 +0100
+date: 2026-12-04 10:00:00 +0100
 categories: [Karriere, Interview-Vorbereitung]
 tags: [interview-prep, public-sector, devops, kubernetes, openshift, handover, sue2]
 ---
