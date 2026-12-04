@@ -1,6 +1,6 @@
 ---
 title: "Helm & GitOps in der Praxis: Charts, Values, Rollbacks & Interview-Spickzettel"
-date: 2026-12-04 11:00:00 +0100
+date: 2026-12-04 10:00:00 +0100
 categories: [DevOps, Kubernetes & OpenShift]
 tags: [helm, gitops, argocd, kubernetes, openshift, devops, interview-prep]
 ---
