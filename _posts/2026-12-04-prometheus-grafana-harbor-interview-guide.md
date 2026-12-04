@@ -1,6 +1,6 @@
 ---
 title: "Prometheus, Grafana & Harbor im Betrieb: Monitoring, Registry & Interview-Spickzettel"
-date: 2026-12-04 11:00:00 +0100
+date: 2026-12-04 10:00:00 +0100
 categories: [DevOps, Kubernetes & OpenShift]
 tags: [prometheus, grafana, harbor, observability, container-registry, kubernetes, openshift, interview-prep]
 ---
