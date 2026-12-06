@@ -25,7 +25,7 @@ Aktuell lebe ich in Pforzheim und suche als DevOps-Engineer eine neue Herausford
 
 Ich suche nach einem Umfeld, in dem ich meine technische Expertise in der Cloud-Infrastruktur mit meiner Leidenschaft für Design und visuelle Kommunikation verbinden kann. 
 
-Alle meine Werke und den Entstehungsprozess gibt es auf meiner GitHub-Seite: [Link zu deiner GitHub Page einfügen]
+Alle meine Werke und den Entstehungsprozess gibt es auf meiner Twitter-Seite: https://x.com/VelvetReptile
 
 Ich freue mich auf den Austausch, auf Feedback zu meinen Bildern und natürlich auf spannende berufliche Perspektiven in der Schweiz.
 

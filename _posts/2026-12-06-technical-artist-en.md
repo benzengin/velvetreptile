@@ -25,7 +25,7 @@ Currently, I live in Pforzheim and, as a DevOps engineer, I am looking for a new
 
 I am looking for an environment where I can combine my technical expertise in cloud infrastructure with my passion for design and visual communication.
 
-You can find all my works and the creative process on my GitHub page: [Insert link to your GitHub Page]
+You can find all my works and the creative process on my Twitter page: https://x.com/VelvetReptile
 
 I look forward to exchanging ideas, receiving feedback on my images, and, of course, exploring exciting professional opportunities in Switzerland.
 
