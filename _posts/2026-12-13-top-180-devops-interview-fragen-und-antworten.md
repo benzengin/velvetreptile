@@ -1,6 +1,6 @@
 ---
 title: "Top 180 DevOps Interview-Fragen & Antworten: Docker, Kubernetes, Terraform, Ansible, Jenkins & GitHub Actions"
-date: 2026-12-13 10:30:00 +0100
+date: 2026-12-13 10:00:00 +0100
 lang: de
 categories: [DevOps, Interview-Vorbereitung]
 tags: [devops, interview, docker, kubernetes, terraform, ansible, jenkins, github-actions, architektur]
