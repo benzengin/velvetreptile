@@ -1,6 +1,6 @@
 ---
 title: "AWS VPC Troubleshooting: Sicherer Internetzugang für private EC2-Instanzen mit NAT Gateway"
-date: 2026-12-13 18:25:00 +0100
+date: 2026-12-13 18:15:00 +0100
 lang: de
 categories: [DevOps, Cloud-Architektur]
 tags: [aws, vpc, ec2, nat-gateway, networking, troubleshooting, terraform, security, devops]
