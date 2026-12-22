@@ -1,7 +1,7 @@
 ---
 title: "Kubernetes Cluster Setup on AWS EC2 Using kubeadm"
 description: "Build a Kubernetes cluster on AWS EC2 with Ubuntu, containerd, kubeadm, kubelet, kubectl, Flannel CNI, and Bash automation. A practical step-by-step guide."
-date: 2026-12-22 09:00:00 +0100
+date: 2026-12-22 08:00:00 +0100
 categories: [Kubernetes, AWS, DevOps]
 tags: [kubernetes, aws, ec2, kubeadm, containerd, ubuntu, flannel, linux, bash-scripting, devops]
 ---
