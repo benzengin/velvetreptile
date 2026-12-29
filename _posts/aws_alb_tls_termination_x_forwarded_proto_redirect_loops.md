@@ -1,6 +1,6 @@
 ---
 title: "AWS ALB TLS Termination Explained: X-Forwarded-Proto, Redirect Loops & End-to-End Encryption"
-date: 2026-12-29 08:06:00 
+date: 2026-12-29 07:06:00 
 categories: [DevOps, AWS & Cloud Architecture]
 tags: [aws, alb, tls, ssl, acm, networking, security, terraform, nginx, devops]
 lang: en
