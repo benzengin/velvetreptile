@@ -1151,4 +1151,4 @@ def inspect_dns_record(domain: str) -> dict:
 * **Expected Answer:** Produces a structured, blameless SRE postmortem separating proximate triggers from systemic architectural gaps, with measurable prevention tasks (e.g., adding readiness probes, alert thresholds, or CI policy checks) rather than blaming individual engineers.
 
 > **Related Posts:** *How to Debug CI/CD Pipelines: A Practical Handbook*, *Architektur-Blueprint: AI-Ready Multi-Tenant SaaS-Plattformen auf Amazon EKS*, *Building an Agentic Home Network Security System with MCP & Cloud Deployment*, and *MiniStack: Leichtgewichtiger Open-Source-AWS-Emulator*.
-{: .prompt-tip }{% endraw %}
+{% endraw %}

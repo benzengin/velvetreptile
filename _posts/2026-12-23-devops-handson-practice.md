@@ -1,5 +1,4 @@
 ---
-{% raw %}
 title: "GitOps on AWS EKS with Helm and Argo CD"
 date: 2026-12-23 09:00:00 +0100
 categories: [DevOps, Kubernetes]
@@ -2165,5 +2164,4 @@ That is the foundation of a reliable GitOps workflow.
 *Happy learning, and keep building!* 🚀
 
 #Kubernetes #AWS #EKS #DevOps #GitOps #ArgoCD #Helm #CloudNative #PlatformEngineering #CI_CD
-{% endraw %}
 {% endraw %}

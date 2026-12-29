@@ -4,7 +4,6 @@ date: 2026-12-15
 tags: [aws, iam, ec2, vpc, s3, static-website, nat-gateway, hands-on, cloud-infrastructure]
 ---
 
-{% raw %}
 # AWS Core Services and Infrastructure: A Hands-On Guide (IAM, EC2, VPC, S3)
 
 These are my notes for the course section **AWS Core Services and Infrastructure** (13 lectures, about 4 hours 20 minutes). The section is hands-on: you create an account, secure it with IAM, launch and use EC2 instances, build a VPC from scratch, and work with S3, including a static website.
@@ -1458,4 +1457,3 @@ Delete the CloudFront distribution (disable it first), the ACM certificate and t
 ---
 
 
-{% endraw %}

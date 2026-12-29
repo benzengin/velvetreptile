@@ -4,7 +4,6 @@ date: 2026-12-11
 tags: [terraform, iac, ai, github-copilot, prompt-engineering, aws, vibe-coding, devops, guardrails]
 ---
 
-{% raw %}
 # AI-Assisted Terraform and Cloud Infrastructure: A Practical Guide
 
 These are my study notes for the course **AI-Assisted Terraform and Cloud Infrastructure**, combined into one article. They follow the course chapters: AI foundations for DevOps engineers, prompt engineering for infrastructure, an introduction to Infrastructure as Code (IaC) with Terraform on Windows, an AI-driven IaC workflow, and advanced "vibe coding" with guardrails.
@@ -1566,4 +1565,3 @@ AI changes **how fast you can write** infrastructure code. It does not change **
 ---
 
 
-{% endraw %}

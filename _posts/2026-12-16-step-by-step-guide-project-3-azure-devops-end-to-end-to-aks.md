@@ -1,5 +1,4 @@
 ---
-{% raw %}
 title: "Project 3 Step-by-Step Guide: Azure DevOps End-to-End CI/CD Pipeline to AKS (Workload Identity & Key Vault)"
 date: 2026-12-16 11:10:00 +0100
 categories: [DevOps, Azure & Kubernetes]
@@ -287,5 +286,4 @@ Document these three verification steps in your GitHub `README.md` with terminal
 
 > **Next in the Series:** **Project 4 Step-by-Step Guide: Automated Cloud Provisioning & Configuration Management with Terraform + Ansible via GitHub Actions (OIDC)** — where we cleanly separate immutable AWS infrastructure provisioning from idempotent OS hardening and application deployment.
 > {: .prompt-tip }
-{% endraw %}
 {% endraw %}

@@ -1,5 +1,4 @@
 ---
-{% raw %}
 title: "Helm & Kustomize: Kubernetes Packaging & Configuration Management"
 date: 2026-12-06 10:00:00 +0100
 categories: [DevOps, Study Notes]
@@ -194,5 +193,4 @@ kubectl diff -k overlays/prod            # Compare local overlay against live cl
   Use **Helm** when packaging reusable, versioned applications for multiple teams or installing third-party infrastructure components. Use **Kustomize** when managing environment-specific variations of your own manifests without template complexity.
 * **How does Helm track release state inside Kubernetes?**
   By default, Helm stores release metadata and revision history as compressed `Secret` objects (`sh.helm.release.v1.<release>.v<revision>`) inside the target namespace.
-{% endraw %}
 {% endraw %}

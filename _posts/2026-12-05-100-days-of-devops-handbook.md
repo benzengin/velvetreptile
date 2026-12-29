@@ -3,8 +3,8 @@ title: "100 Days of DevOps: The Complete English Handbook"
 date: 2026-12-05
 tags: [devops, linux, git, docker, kubernetes, jenkins, ansible, terraform, aws, handbook, cheat-sheet]
 ---
-
 {% raw %}
+
 # 100 Days of DevOps: The Complete English Handbook
 
 This handbook combines my notes from the **100 Days of DevOps** course into a single reference. It covers 100 days of hands-on topics: Linux administration, Git, Docker, Kubernetes, Jenkins, Ansible and Terraform. Each day has the key concepts, the most useful commands and configuration examples, and a short troubleshooting guide.

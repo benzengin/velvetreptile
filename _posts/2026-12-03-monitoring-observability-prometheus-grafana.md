@@ -114,4 +114,4 @@ groups:
 7. **Teil 7:** Kubernetes vertieft – ConfigMaps, Secrets, Storage & Ingress
 8. **Teil 8:** Infrastructure as Code (IaC) mit Terraform
 9. **Teil 9:** Configuration Management mit Ansible
-10. **Teil 10:** Monitoring & Observability – Prometheus, Grafana & Alerting{% endraw %}
+{% endraw %}

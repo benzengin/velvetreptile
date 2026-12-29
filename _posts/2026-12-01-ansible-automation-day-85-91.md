@@ -3,6 +3,7 @@ title: "Ansible Automation – Tag 85 bis 91: file, ping, Pakete, blockinfile, D
 date: 2026-12-01
 tags: [ansible, automation, modules, file, ping, package, blockinfile, lineinfile, service, acl, devops]
 ---
+{% raw %}
 
 # Ansible Automation – Tag 85 bis 91
 
@@ -638,7 +639,6 @@ Ein leerer `block: ""` entfernt den Block ebenfalls.
 | Zeilen verlieren Einrückung | Block-Literal `\|` verwenden, Einrückung beachten (`\|-` entfernt letzten Zeilenumbruch) |
 | Marker stören die Konfiguration | Kommentarzeichen der Datei im `marker` verwenden |
 | Dienst startet nach Änderung nicht | `validate` verwenden, `backup: true` für Rückkehr |
-| Werte mit Sonderzeichen werden verändert | Jinja2-Ausdrücke maskieren (`{% raw %}...{% endraw %}`) |
 
 ---
 
@@ -1256,3 +1256,4 @@ ansible app_servers -b -m command -a "getfacl /opt/data"
 ## Fazit
 
 Dieser Abschnitt liefert die **Alltagsmodule** von Ansible: **`file`** legt Dateien und Verzeichnisse an (Tag 85), **`ping`** prüft die Verbindung (Tag 86), **`package`** installiert Software (Tag 87), **`blockinfile`** und **`lineinfile`** pflegen Konfigurationsdateien (Tag 88, 91), **`service`** und **`systemd`** steuern Dienste (Tag 89) und **`acl`** vergibt feingranulare Rechte (Tag 90). Mit diesen Bausteinen entstehen vollständige, **idempotente** Playbooks, die Server reproduzierbar von der Paketinstallation bis zur laufenden, abgesicherten Anwendung bringen. Wichtig bleibt: das **passende Modul** statt `command`/`shell` wählen, Änderungen mit **`--check --diff`** vorab prüfen, Konfigurationen per **`validate`** absichern und Dienste per **Handler** nur bei Bedarf neu laden.
+{% endraw %}

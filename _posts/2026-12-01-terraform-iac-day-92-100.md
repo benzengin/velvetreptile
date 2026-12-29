@@ -3,8 +3,8 @@ title: "Terraform IaC – Tag 92 bis 100: Jinja2, Bedingungen, VPC, Security Gro
 date: 2026-12-01
 tags: [terraform, aws, iac, ansible, jinja2, vpc, ec2, iam, dynamodb, cloudwatch, devops]
 ---
-
 {% raw %}
+
 # Terraform IaC – Tag 92 bis 100
 
 Dieser Artikel fasst den letzten Kursabschnitt **Terraform IaC** zusammen und dient als Nachschlagewerk. Er beginnt mit zwei Ansible-Themen (**Jinja2-Templates** und **Bedingungen**, Tag 92–93) und führt dann in **Terraform** auf **AWS** ein (Tag 94–100). Er baut auf **Ansible Automation (Tag 85–91)** auf.

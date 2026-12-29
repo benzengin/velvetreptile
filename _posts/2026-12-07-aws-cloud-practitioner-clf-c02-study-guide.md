@@ -4,7 +4,6 @@ date: 2026-12-07
 tags: [aws, cloud-practitioner, clf-c02, certification, iam, s3, ec2, vpc, rds, lambda, cloudformation, study-guide]
 ---
 
-{% raw %}
 # AWS Certified Cloud Practitioner (CLF-C02): Complete Study Guide
 
 These are my study notes for the **AWS Certified Cloud Practitioner (CLF)** exam prep course, combined into one article. They follow the chapter order of the course: cloud basics and exam preparation, management and governance, security, storage, compute, networking, databases, application integration, analytics, developer tools and migration, followed by a summary with exam strategy.
@@ -2814,4 +2813,3 @@ Good luck with the exam!
 ---
 
 
-{% endraw %}

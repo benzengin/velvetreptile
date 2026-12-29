@@ -102,4 +102,4 @@ ansible-vault encrypt secrets.yml                         # Sensible Variablen-D
 * **SSH-Host-Key-Checking blockiert CI/CD-Pipelines:**
   Bei neu erstellten Cloud-Instanzen fragt SSH interaktiv nach dem Fingerprint. Lösung: Sauberes Key-Management oder gezielt `ANSIBLE_HOST_KEY_CHECKING=False` in der Pipeline setzen.
 
-**Vorheriger Teil:** *Teil 8 – Infrastructure as Code (IaC) mit Terraform*{% endraw %}
+{% endraw %}

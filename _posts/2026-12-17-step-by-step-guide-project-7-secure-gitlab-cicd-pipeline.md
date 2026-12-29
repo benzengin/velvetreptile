@@ -1,5 +1,4 @@
 ---
-{% raw %}
 title: "Project 7 Step-by-Step Guide: Secure GitLab CI/CD Pipeline (Gitleaks, Trivy, SBOM & Cosign)"
 date: 2026-12-17 09:20:00 +0100
 categories: [DevOps, DevSecOps & CI/CD]
@@ -201,5 +200,4 @@ Add screenshots and terminal logs of these three checks to your GitHub/GitLab `R
 
 > **Next in the Series:** **Project 8 Step-by-Step Guide: GitLab CI/CD End-to-End to Red Hat OpenShift** — deploying non-root, SCC-compliant enterprise workloads with OpenShift Routes and automated rollouts.
 > {: .prompt-tip }
-{% endraw %}
 {% endraw %}
