@@ -8,7 +8,7 @@ mermaid: true
 ---
 
 > **TL;DR:** When a website hosted on Kubernetes stops loading, most engineers jump straight into Pod logs—even though the request may **never have reached the Pod**. Follow the traffic path in order (**DNS → Load Balancer → Ingress → Service → Pod**) and check one thing at each stop to pinpoint the outage in minutes.
-> {: .prompt-info }
+{: .prompt-info }
 
 ## 1. The Request Path: Check One Stop at a Time
 
@@ -30,7 +30,7 @@ flowchart LR
 
 ## 2. Step-by-Step Diagnostic Checklist
 
-### 1️⃣ DNS — Does the Name Resolve to the Right Address?
+### 1. DNS — Does the Name Resolve to the Right Address?
 
 ```bash
 nslookup app.example.com
@@ -40,7 +40,7 @@ dig +short app.example.com
 
 Confirm it points to your Load Balancer's public IP or CNAME (not a stale address).
 
-### 2️⃣ Load Balancer — Does Anything Answer?
+### 2. Load Balancer — Does Anything Answer?
 
 ```bash
 curl -Iv https://app.example.com
@@ -48,7 +48,7 @@ curl -Iv https://app.example.com
 
 Check whether you get a TCP timeout (Security Group / firewall), a TLS certificate error, or an HTTP status code (`502`, `503`, `504`).
 
-### 3️⃣ Ingress — Is There a Rule for This Host and Path?
+### 3. Ingress — Is There a Rule for This Host and Path?
 
 ```bash
 kubectl get ingress -A
@@ -57,14 +57,14 @@ kubectl describe ingress <ingress-name> -n <namespace>
 
 Verify that the `HOSTS`, `PATHS`, `CLASS`, and backend `SERVICE:PORT` match your request exactly. *(If using Gateway API, check `kubectl get httproute -n <namespace>` and its `Accepted`/`Programmed` conditions.)*
 
-### 4️⃣ Service — Does It Have Any Pods Behind It?
+### 4. Service — Does It Have Any Pods Behind It?
 
 ```bash
 kubectl get svc <service-name> -n <namespace>
 kubectl get endpointslices -l kubernetes.io/service-name=<service-name> -n <namespace>
 ```
 
-### 5️⃣ Pod — Is It Running and Ready?
+### 5. Pod — Is It Running and Ready?
 
 ```bash
 kubectl get pods -n <namespace> -o wide
@@ -93,7 +93,7 @@ kubectl get pods -n <namespace> --show-labels
 | **`504 Gateway Timeout`** | The app (or a downstream DB/API) is too slow to respond before the timeout | Check Pod CPU throttling, slow queries, and Ingress/ALB timeout annotations |
 
 > **First-Response Tip:** Save this checklist for your next on-call outage. Working sequentially from **DNS → Load Balancer → Ingress → Service → Pod** turns chaotic firefighting into a repeatable 3-minute triage.
-> {: .prompt-tip }
+{: .prompt-tip }
 
 > **Related Posts:** *How to Debug a Stuck Kubernetes Rollout: Image Pulls, Probes, Scheduling & Recovery* and *AWS ALB TLS Termination Explained: X-Forwarded-Proto, Redirect Loops & End-to-End Encryption*.
-> {: .prompt-info }
+{: .prompt-info }
