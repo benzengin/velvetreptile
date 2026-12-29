@@ -1,6 +1,6 @@
 ---
 title: "Building a Kubernetes AI Agent: A Hands-on Guide with LangChain, LangGraph, AWS Bedrock, and Amazon EKS"
-date: 2026-12-29 08:00:00 
+date: 2026-12-29 08:00:00 +0100
 categories: [AI, Kubernetes, DevOps]
 tags: [kubernetes, ai-agents, langchain, langgraph, aws-bedrock, eks, python, devops, cloud-native]
 description: "Learn how to design, build, secure, and deploy a production-oriented AI agent on Kubernetes using LangChain, LangGraph, AWS Bedrock, and Amazon EKS."
