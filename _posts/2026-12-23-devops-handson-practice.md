@@ -4,8 +4,8 @@ date: 2026-12-23 09:00:00 +0100
 categories: [DevOps, Kubernetes]
 tags: [kubernetes, aws, eks, argocd, helm, gitops, devops, cloud-native, cicd]
 description: "A practical guide to implementing GitOps-based Kubernetes deployments on AWS EKS using Helm and Argo CD, including automated synchronization, self-healing, pruning, and Git-based rollbacks."
+lang: en
 ---
-
 # GitOps on AWS EKS with Helm and Argo CD
 
 GitOps is more than a deployment technique. It is an operational model that makes Git the central source of truth for application configuration and infrastructure state.
