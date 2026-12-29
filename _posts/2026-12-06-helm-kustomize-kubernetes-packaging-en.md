@@ -1,10 +1,12 @@
 ---
+{% raw %}
 title: "Helm & Kustomize: Kubernetes Packaging & Configuration Management"
 date: 2026-12-06 10:00:00 +0100
 categories: [DevOps, Study Notes]
 tags: [kubernetes, k8s, helm, kustomize, packaging, gitops, yaml, devops]
 mermaid: true
 ---
+{% raw %}
 
 > **TL;DR:** Managing raw Kubernetes YAML files across multiple environments (`dev`, `staging`, `prod`) quickly leads to copy-paste drift. **Helm** acts as a package manager using parameterized Go templates and `values.yaml` files, while **Kustomize** (built directly into `kubectl`) uses a template-free overlay approach to patch clean base manifests per environment.
 
@@ -192,3 +194,5 @@ kubectl diff -k overlays/prod            # Compare local overlay against live cl
   Use **Helm** when packaging reusable, versioned applications for multiple teams or installing third-party infrastructure components. Use **Kustomize** when managing environment-specific variations of your own manifests without template complexity.
 * **How does Helm track release state inside Kubernetes?**
   By default, Helm stores release metadata and revision history as compressed `Secret` objects (`sh.helm.release.v1.<release>.v<revision>`) inside the target namespace.
+{% endraw %}
+{% endraw %}

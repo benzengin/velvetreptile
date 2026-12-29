@@ -42,6 +42,7 @@ Ich kenne den Ablauf bei deinem Vermittler oder Kunden nicht. Üblich ist, dass 
 **Grundregel für das Gespräch:** Behaupte nichts, was du nicht kannst. Interviewer fragen bei Behauptungen gezielt nach. Ehrlich benannte Lücken mit einem Plan wirken stärker als aufgeblähte Angaben, die auffliegen.
 
 ---
+{% raw %}
 
 ## 2. Dein Kurzprofil und der ehrliche Umgang mit Lücken
 
@@ -1211,3 +1212,4 @@ Erstelle danach eine `Application` (Abschnitt 7.2) für ein kleines Git-Reposito
 - [ ] Offene Themen, bei denen du dich unsicher gefühlt hast, **nacharbeiten** (gut für L2)
 
 Du musst nicht alles wissen. Ein L1-Gespräch prüft vor allem, ob **dein Profil grundsätzlich passt**, ob du **klar kommunizieren** kannst und ob du **ehrlich und lernbereit** bist. Viel Erfolg am Donnerstag!
+{% endraw %}

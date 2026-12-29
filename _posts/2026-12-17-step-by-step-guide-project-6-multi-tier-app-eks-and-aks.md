@@ -5,6 +5,7 @@ categories: [DevOps, Multi-Cloud & Kubernetes]
 tags: [eks, aks, kubernetes, multi-cloud, helm, aws, azure, postgresql, hpa, portfolio-blueprint]
 mermaid: true
 ---
+{% raw %}
 
 > **TL;DR:** This hands-on guide walks you through **Project 6** of the 2027 DevOps Portfolio Series: deploying a **portable three-tier application** (Frontend → Stateless API → Managed PostgreSQL + Redis Cache) across both **Amazon EKS (AWS)** and **Azure Kubernetes Service (AKS)** using a **single cloud-agnostic Helm chart** with thin cloud-specific overlays (`values-eks.yaml` and `values-aks.yaml`).
 > {: .prompt-info }
@@ -246,3 +247,4 @@ helm upgrade --install three-tier ./charts/three-tier-app \
 
 > **Next in the Series:** **Project 7 Step-by-Step Guide: Secure GitLab CI/CD Pipeline (Gitleaks, Trivy, SBOM & Cosign Keyless Signing)** — hardening your software supply chain with zero static secrets.
 > {: .prompt-tip }
+{% endraw %}

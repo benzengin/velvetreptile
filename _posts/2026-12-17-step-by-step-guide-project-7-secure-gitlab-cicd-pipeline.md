@@ -6,6 +6,7 @@ categories: [DevOps, DevSecOps & CI/CD]
 tags: [gitlab-ci, devsecops, cosign, trivy, gitleaks, sbom, supply-chain-security, oidc, docker, portfolio-blueprint]
 mermaid: true
 ---
+{% raw %}
 
 > **TL;DR:** This hands-on guide walks you through **Project 7** of the 2027 DevOps Portfolio Series: building a **Zero-Trust, Supply-Chain-Hardened GitLab CI/CD Pipeline**. Instead of blindly building and pushing containers with static credentials, this pipeline enforces **Gitleaks secret detection**, **multi-stage Docker builds**, **Trivy vulnerability & misconfiguration gates**, **CycloneDX SBOM generation**, **keyless Sigstore Cosign image signing via OIDC JWTs**, and **Protected Production Environments**.
 > {: .prompt-info }
@@ -200,4 +201,5 @@ Add screenshots and terminal logs of these three checks to your GitHub/GitLab `R
 
 > **Next in the Series:** **Project 8 Step-by-Step Guide: GitLab CI/CD End-to-End to Red Hat OpenShift** — deploying non-root, SCC-compliant enterprise workloads with OpenShift Routes and automated rollouts.
 > {: .prompt-tip }
+{% endraw %}
 {% endraw %}

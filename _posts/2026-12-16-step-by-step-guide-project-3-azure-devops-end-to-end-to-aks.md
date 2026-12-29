@@ -1,10 +1,12 @@
 ---
+{% raw %}
 title: "Project 3 Step-by-Step Guide: Azure DevOps End-to-End CI/CD Pipeline to AKS (Workload Identity & Key Vault)"
 date: 2026-12-16 11:10:00 +0100
 categories: [DevOps, Azure & Kubernetes]
 tags: [azure-devops, aks, acr, azure-key-vault, workload-identity, kubernetes, helm, cicd, portfolio-blueprint]
 mermaid: true
 ---
+{% raw %}
 
 > **TL;DR:** This hands-on guide walks you through **Project 3** of the 2027 DevOps Portfolio Series: an enterprise-grade, **secretless Azure DevOps Multi-Stage CI/CD pipeline** deploying containerized microservices to **Azure Kubernetes Service (AKS)**. Instead of storing expiring Service Principal secrets or kubeconfig files, you will configure **Microsoft Entra Workload Identity (OIDC Federation)**, push immutable images to **Azure Container Registry (ACR)**, mount secrets dynamically from **Azure Key Vault**, and enforce manual **Production Environment Approval Gates** before rolling out via **Helm**.
 > {: .prompt-info }
@@ -285,3 +287,5 @@ Document these three verification steps in your GitHub `README.md` with terminal
 
 > **Next in the Series:** **Project 4 Step-by-Step Guide: Automated Cloud Provisioning & Configuration Management with Terraform + Ansible via GitHub Actions (OIDC)** — where we cleanly separate immutable AWS infrastructure provisioning from idempotent OS hardening and application deployment.
 > {: .prompt-tip }
+{% endraw %}
+{% endraw %}
