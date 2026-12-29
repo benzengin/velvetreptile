@@ -1881,7 +1881,7 @@ spec:
 ```
 
 Create `templates/service.yaml`:
-
+{% raw %}
 ```yaml
 apiVersion: v1
 kind: Service
@@ -1895,7 +1895,7 @@ spec:
     - port: {{ .Values.service.port }}
       targetPort: 80
 ```
-
+{% endraw %}
 Validate the chart:
 
 ```bash
