@@ -5,6 +5,7 @@ categories: [DevOps, Configuration Management]
 tags: [ansible, aws, vpc, ec2, apache, mysql, automation, iac, devops]
 mermaid: true
 ---
+{% raw %}
 
 > **TL;DR:** A hands-on infrastructure automation blueprint demonstrating how to configure and deploy a **Two-Tier Web & Database Architecture on AWS** using **Ansible**—covering VPC public/private subnet segmentation, SSH connectivity (including Bastion `ProxyJump` and AWS SSM), idempotent YAML playbooks for **Apache** and **MySQL**, **Ansible Vault** secret encryption, and dynamic EC2 inventories.
 > {: .prompt-info }
@@ -232,3 +233,4 @@ When moving this two-tier architecture from a learning lab to a hardened product
 
 > **Security Reminder:** Ensure the MySQL EC2 instance's Security Group allows inbound TCP traffic on port `3306` **only** from the Web Server's Security Group ID—never from `0.0.0.0/0`.
 > {: .prompt-warning }
+{% endraw %}

@@ -5,6 +5,7 @@ categories: [DevOps, Kurs-Notizen]
 tags: [cicd, github-actions, aws-ec2, docker, automation, devops]
 mermaid: true
 ---
+{% raw %}
 
 > **TL;DR:** **Continuous Integration (CI)** prüft Code-Änderungen automatisch durch Build, Linting und Tests bei jedem Push oder Pull Request. **Continuous Deployment / Delivery (CD)** rollt geprüfte Artefakte oder Container automatisiert auf Zielsysteme wie eine **AWS EC2**-Instanz aus.
 
@@ -124,3 +125,4 @@ Zugangsdaten (wie `EC2_HOST`, `EC2_SSH_KEY`, `DOCKERHUB_TOKEN`) gehören **niema
 **Vorheriger Teil:** *Teil 4 – Docker vertieft: Volumes, Networking, Registry & Zusammenspiel*
 
 **Weiter zu Teil 6:** *Kubernetes Grundlagen & Cluster-Architektur*
+{% endraw %}

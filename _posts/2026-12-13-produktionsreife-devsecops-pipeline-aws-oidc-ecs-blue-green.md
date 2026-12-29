@@ -6,6 +6,7 @@ categories: [DevOps, DevSecOps]
 tags: [aws, devsecops, github-actions, oidc, ecs, fargate, codedeploy, ecr, terraform, golang]
 mermaid: true
 ---
+{% raw %}
 
 > **TL;DR:** Ein kompletter Enterprise-Blueprint für eine **produktionsreife DevSecOps-Pipeline auf AWS** ohne statische Access Keys und ohne manuelle Deployments: mit **Shift-Left-Security-Gates** in jedem Pull Request (*Gitleaks, CodeQL, golangci-lint, govulncheck, Trivy, ≥ 80 % Coverage, Terraform Test & Plan*), **GitHub Actions OIDC**, **No-Pull ECR Image Promotion**, **ECS Fargate Blue/Green Deployments via AWS CodeDeploy** sowie täglicher **Terraform Drift Detection**.
 > {: .prompt-info }
@@ -257,3 +258,4 @@ jobs:
 
 > **Wichtiges Sicherheitsprinzip für Drift Detection:** Gib dem täglichen Drift-Check-Job eine dedizierte **Read-Only IAM-Rolle**, die ausschließlich `terraform plan` ausführen darf, aber keinerlei Schreibrechte (`apply`/`destroy`) besitzt.
 > {: .prompt-warning }
+{% endraw %}

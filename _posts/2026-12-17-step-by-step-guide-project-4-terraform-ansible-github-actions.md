@@ -231,6 +231,7 @@ Create `ansible/roles/webserver/tasks/main.yml`:
 
 ```
 ---
+{% raw %}
 - name: Update apt cache and apply security upgrades
   ansible.builtin.apt:
     update_cache: true
@@ -386,3 +387,4 @@ jobs:
 
 > **Next in the Series:** **Project 5 Step-by-Step Guide: Full-Stack Observability with the LGTM Stack (Prometheus, Loki, Tempo, Grafana & OpenTelemetry)** — where we correlate metrics, logs, and distributed traces end-to-end.
 > {: .prompt-tip }
+{% endraw %}

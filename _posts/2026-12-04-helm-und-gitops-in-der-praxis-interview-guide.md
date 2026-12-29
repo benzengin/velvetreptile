@@ -4,6 +4,7 @@ date: 2026-12-04 10:00:00 +0100
 categories: [DevOps, Kubernetes & OpenShift]
 tags: [helm, gitops, argocd, kubernetes, openshift, devops, interview-prep]
 ---
+{% raw %}
 
 In nahezu jedem Kubernetes- und OpenShift-Projekt sind **Helm** und **GitOps** die zentralen Werkzeuge, um Anwendungen reproduzierbar, versioniert und umgebungsabhängig (`dev`, `stage`, `prod`) bereitzustellen. Dieser Artikel fasst Struktur, wichtige Befehle, typische Fehlerbilder und Interview-Antworten kompakt zusammen.
 
@@ -119,3 +120,4 @@ Klartext-Passwörter gehören **niemals** in ein Git-Repository. Gängige Muster
 > 2. **Saubere Trennung von CI und CD:** Die CI-Pipeline baut, scannt (z. B. in Harbor) und pusht das Image und aktualisiert lediglich den Image-Tag im GitOps-Repository – ohne direkten Cluster-Zugriff.
 > 3. **Auditierbarkeit & Rollbacks:** Ein GitOps-Controller wie Argo CD hält den Cluster synchron, erkennt Drift automatisch und ermöglicht bei Problemen ein sofortiges, nachvollziehbares Rollback über `git revert` oder `helm rollback`.
 {: .prompt-tip }
+{% endraw %}

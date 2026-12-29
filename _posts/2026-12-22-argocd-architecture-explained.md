@@ -5,6 +5,7 @@ categories: [DevOps, Kubernetes, GitOps]
 tags: [argo-cd, kubernetes, gitops, devops, cicd, architecture, prometheus, grafana]
 description: "A practical, architecture-focused guide to understanding Argo CD components, reconciliation, GitOps workflows, high availability, security, and monitoring."
 ---
+{% raw %}
 
 # Argo CD Architecture Explained 🚀
 
@@ -2511,3 +2512,4 @@ The real value of learning Argo CD is not knowing how to deploy an application. 
 ---
 
 *End of guide.*
+{% endraw %}

@@ -6,6 +6,7 @@ categories: [DevOps, Kubernetes]
 tags: [aws, eks, kubernetes, multi-tenancy, gitops, argocd, karpenter, ai-workloads, saas, devops]
 mermaid: true
 ---
+{% raw %}
 
 > **TL;DR:** Wie entwirft man eine skalierbare **Multi-Tenant SaaS-Plattform auf Amazon EKS**, die klassische Microservices und **Agentic AI Workloads** sicher betreibt? Dieser Architektur-Blueprint zeigt dir die drei entscheidenden Bausteine: **strikte Tenant-Isolation** (*Namespaces, NetworkPolicies, EKS Pod Identity, ResourceQuotas*), **deklaratives GitOps-Onboarding** (*Argo CD ApplicationSets*) sowie **elastische Skalierung** (*Karpenter & KEDA*) für bursty KI-Agenten.
 {: .prompt-info }
@@ -179,3 +180,4 @@ Je nach Compliance- und Sicherheitsanforderungen deiner SaaS-Kunden lässt sich 
 
 > **Verwandte Artikel:** *DevSecOps & GitOps Mega-Projekt auf AWS EKS mit Jenkins, SonarQube, Trivy & Argo CD*, *End-to-End Kubernetes Project Blueprint auf AWS EKS* sowie *Das komplette Kubernetes-Ökosystem: Die 18 wichtigsten Cloud-Native-Tools für Produktion*.
 {: .prompt-tip }
+{% endraw %}

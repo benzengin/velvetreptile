@@ -5,6 +5,7 @@ categories: [DevOps, Observability & SRE]
 tags: [observability, prometheus, loki, tempo, grafana, opentelemetry, sre, monitoring, tracing, portfolio-blueprint]
 mermaid: true
 ---
+{% raw %}
 
 > **TL;DR:** This hands-on guide walks you through **Project 5** of the 2027 DevOps Portfolio Series: building a **Full-Stack Observability Platform** using the **LGTM Stack** (**L**oki for logs, **G**rafana for visualization, **T**empo for distributed tracing, and **P**rometheus for metrics) unified by the **OpenTelemetry Collector**. By the end, you will click a single slow trace in Grafana, jump directly to its exact container error logs in Loki, and correlate it with real-time Prometheus latency metrics.
 {: .prompt-info }
@@ -318,3 +319,4 @@ docker compose ps
 
 > **Next in the Series:** **Project 6 Step-by-Step Guide: Multi-Tier Application Deployment Across Both AWS EKS and Azure AKS** — building portable Kubernetes manifests, Helm charts, and cloud-agnostic Ingress routing across two major cloud providers.
 {: .prompt-tip }
+{% endraw %}

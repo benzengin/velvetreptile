@@ -5,6 +5,7 @@ categories: [Kubernetes, GitOps, DevOps]
 tags: [argocd, gitops, kubernetes, devops, cicd, cloud-native, automation, helm, kustomize, platform-engineering]
 description: "Understand Argo CD architecture, internal components, GitOps reconciliation, multi-cluster deployments, security, high availability, and production implementation."
 ---
+{% raw %}
 
 # Argo CD Architecture Explained: A Comprehensive GitOps Handbook
 
@@ -1982,3 +1983,4 @@ After completing this handbook and its practical exercises, participants should 
 - Design scalable and highly available GitOps platforms.
 
 The ultimate goal is to move beyond simply using Argo CD and develop a deep understanding of how it works internally, why its architecture is designed this way, and how to operate it reliably in real-world enterprise Kubernetes environments.
+{% endraw %}

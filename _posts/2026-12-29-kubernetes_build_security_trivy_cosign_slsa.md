@@ -6,6 +6,7 @@ tags: [kubernetes, devsecops, security, trivy, cosign, sigstore, slsa, supply-ch
 lang: en
 mermaid: true
 ---
+{% raw %}
 
 > **TL;DR:** Security shouldn't begin after deployment—it starts during the build process itself. In a DevSecOps environment, hardening your container image build pipeline protects against CVEs, unauthorized code changes, and supply-chain attacks. This guide walks through the **7 essential Kubernetes Build Security practices**, a **secure CI/CD pipeline architecture**, a **GitHub Actions workflow** with **Trivy** and **Cosign**, and cluster-side verification.
 > {: .prompt-info }
@@ -146,3 +147,4 @@ A secure Kubernetes environment starts long before `kubectl apply`:
 
 > **Related Posts:** *Kubernetes Network Security: Network Policies, Calico/Cilium, TLS & Zero Trust Networking* and *Inside kube-scheduler: Filtering, Scoring, Binding & Debugging Pending Pods*.
 > {: .prompt-tip }
+{% endraw %}

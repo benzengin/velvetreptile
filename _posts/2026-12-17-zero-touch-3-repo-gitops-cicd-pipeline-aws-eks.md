@@ -5,6 +5,7 @@ categories: [DevOps, Kubernetes & GitOps]
 tags: [gitops, aws, eks, terraform, argocd, helm, sonarqube, ecr, github-actions, cicd]
 mermaid: true
 ---
+{% raw %}
 
 > **TL;DR:** Mixing Terraform infrastructure code, Helm manifests, and application source code inside a single repository leads to fragile pipelines, unnecessary rebuilds, and overly broad IAM permissions. This blueprint walks through a **zero-touch, 3-repository GitOps CI/CD architecture on Amazon EKS** separating **Application & CI (`vprofile-app`)**, **Desired Cluster State (`vprofile-helm`)**, and **Cloud Infrastructure (`vprofile-Infra`)**—so Git serves as your single auditable control plane.
 > {: .prompt-info }
@@ -268,3 +269,4 @@ jobs:
 
 > **Related Posts:** *Project 2 Step-by-Step Guide: GitOps Control Plane on Kubernetes with Argo CD (App-of-Apps)*, *Project 4 Step-by-Step Guide: Terraform + Ansible via GitHub Actions*, and *Top 10 Standout DevOps Portfolio Projects for 2027*.
 > {: .prompt-tip }
+{% endraw %}

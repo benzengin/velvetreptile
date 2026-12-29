@@ -3,6 +3,7 @@ title: "Jenkins Pipelines & Ansible – Tag 78 bis 84: Bedingungen, Deployment, 
 date: 2026-12-01
 tags: [jenkins, pipeline, ansible, inventory, playbook, copy, deployment, ci-cd, devops]
 ---
+{% raw %}
 
 # Jenkins Pipelines & Ansible – Tag 78 bis 84
 
@@ -1315,3 +1316,4 @@ Oder mit Parametern `setype: httpd_sys_content_t` im `copy`-Modul.
 ## Fazit
 
 Der erste Teil dieses Abschnitts vertieft **Jenkins Pipelines**: **Bedingungen** machen Abläufe flexibel (Tag 78), **Deployment-Jobs** liefern Software auf Server aus (Tag 79), **Chained Builds** verbinden Jobs zu Ketten (Tag 80) und die **Multistage-Pipeline** bündelt Build, Test und Deployment in einem versionierten Ablauf (Tag 81). Im zweiten Teil kommt **Ansible** zurück: Das **Inventory** beschreibt die Zielserver (Tag 82), **Playbooks** automatisieren Konfiguration reproduzierbar, und eine saubere Fehlersuche macht sie zuverlässig (Tag 83). Mit den **Kopiermodulen** lassen sich Daten auf viele Server verteilen (Tag 84). Gemeinsam ist beiden Welten das Prinzip **Automatisierung als Code**: versionierbar, wiederholbar, nachvollziehbar und mit **Verifikation** am Ende jedes Schritts.
+{% endraw %}

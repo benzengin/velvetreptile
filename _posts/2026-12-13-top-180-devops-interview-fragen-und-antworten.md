@@ -6,6 +6,7 @@ categories: [DevOps, Interview-Vorbereitung]
 tags: [devops, interview, docker, kubernetes, terraform, ansible, jenkins, github-actions, architektur]
 mermaid: true
 ---
+{% raw %}
 
 > **TL;DR:** Die ultimative Interview-Vorbereitung für **DevOps Engineers & DevOps Architects**: **180 fokussierte Fragen und praxisnahe Antworten** aufgeteilt auf die sechs wichtigsten Kerntechnologien – **Docker (1–30)**, **Kubernetes (31–60)**, **Terraform (61–90)**, **Ansible (91–120)**, **Jenkins (121–150)** und **GitHub Actions (151–180)**.
 {: .prompt-info }
@@ -417,3 +418,4 @@ flowchart LR
 
 > **Tipp für dein Interview:** Beantworte offene Szenario-Fragen immer nach dem **4-Schritt-Muster**: **1. Kontext & Annahmen klären → 2. Architektur / Lösung skizzieren → 3. Trade-offs & Security benennen → 4. Monitoring & Troubleshooting ergänzen**.
 {: .prompt-tip }
+{% endraw %}

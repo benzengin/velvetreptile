@@ -6,6 +6,7 @@ categories: [DevOps, Kurs-Notizen]
 tags: [kubernetes, eks, aws, terraform, github-actions, docker, blueprint, cicd, devops]
 mermaid: true
 ---
+{% raw %}
 
 > **TL;DR:** Ein praxisnaher Ende-zu-Ende-Blueprint für ein vollständiges Kubernetes-Projekt auf **AWS EKS** – inklusive sauberer Repository-Struktur, Multi-Stage-Dockerfile, Terraform-Setup (`VPC` + `EKS`), produktionsreifen Kubernetes-Manifesten (`Deployment`, `Service`, `Ingress`, `HPA`, `ConfigMap`, `PVC`), automatisierter **GitHub-Actions-CI/CD-Pipeline** sowie typischen Best Practices für den Produktivbetrieb.
 {: .prompt-info }
@@ -352,3 +353,4 @@ Wenn du diesen Blueprint für echte Unternehmensumgebungen weiterentwickelst, so
 
 > **Verwandte Artikel:** *Teil 5 – CI/CD & Automatisierung*, *Teil 6 & 7 – Kubernetes*, *Teil 8 – Terraform*, *GitOps mit ArgoCD & Flux* sowie *Cloud Architecture & Production Patterns (AWS & Terraform)*.
 {: .prompt-tip }
+{% endraw %}

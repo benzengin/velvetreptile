@@ -5,6 +5,7 @@ categories: [DevOps, Kurs-Notizen]
 tags: [ansible, configuration-management, automation, yaml, playbooks, devops]
 mermaid: true
 ---
+{% raw %}
 
 > **TL;DR:** Während **Terraform** die Infrastruktur bereitstellt (*Provisioning*), richtet **Ansible** Betriebssysteme, Pakete, Dienste und Konfigurationsdateien auf bestehenden Servern ein (*Configuration Management*). Ansible arbeitet **agentenlos** über SSH, beschreibt den Soll-Zustand in **YAML-Playbooks** und ist **idempotent** – mehrfaches Ausführen führt immer zum gleichen Ergebnis.
 
@@ -101,4 +102,4 @@ ansible-vault encrypt secrets.yml                         # Sensible Variablen-D
 * **SSH-Host-Key-Checking blockiert CI/CD-Pipelines:**
   Bei neu erstellten Cloud-Instanzen fragt SSH interaktiv nach dem Fingerprint. Lösung: Sauberes Key-Management oder gezielt `ANSIBLE_HOST_KEY_CHECKING=False` in der Pipeline setzen.
 
-**Vorheriger Teil:** *Teil 8 – Infrastructure as Code (IaC) mit Terraform*
+**Vorheriger Teil:** *Teil 8 – Infrastructure as Code (IaC) mit Terraform*{% endraw %}

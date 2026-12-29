@@ -5,6 +5,7 @@ categories: [DevOps, Kurs-Notizen]
 tags: [monitoring, observability, prometheus, grafana, alerting, devops]
 mermaid: true
 ---
+{% raw %}
 
 > **TL;DR:** **Monitoring** beantwortet die Frage, *ob* ein System gesund läuft (Schwellenwerte & Alerts), während **Observability** hilft zu verstehen, *warum* sich ein System unerwartet verhält. **Prometheus** sammelt zeitbasierte Metriken über ein Pull-Modell (`/metrics`), **Grafana** visualisiert diese in Dashboards, und der **Alertmanager** benachrichtigt das Team bei Störungen.
 
@@ -113,4 +114,4 @@ groups:
 7. **Teil 7:** Kubernetes vertieft – ConfigMaps, Secrets, Storage & Ingress
 8. **Teil 8:** Infrastructure as Code (IaC) mit Terraform
 9. **Teil 9:** Configuration Management mit Ansible
-10. **Teil 10:** Monitoring & Observability – Prometheus, Grafana & Alerting
+10. **Teil 10:** Monitoring & Observability – Prometheus, Grafana & Alerting{% endraw %}

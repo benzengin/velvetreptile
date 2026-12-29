@@ -5,6 +5,7 @@ date: 2026-12-21 08:40:00 +0100
 categories: [Cloud, AWS, DevOps]
 tags: [aws, docker, terraform, ecs, fargate, ecr, golang, cloudwatch, github-actions, cicd]
 ---
+{% raw %}
 
 # From Localhost to AWS ECS Fargate: Building a Complete Deployment 🚀
 
@@ -1839,3 +1840,4 @@ Next, we could extend the project with database integration, managed secrets, au
 
 *This tutorial is intended as a learning project. Review AWS security, availability, operational, and cost requirements before using the architecture for production workloads.*
 
+{% endraw %}

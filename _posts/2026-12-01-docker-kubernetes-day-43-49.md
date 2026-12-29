@@ -3,6 +3,7 @@ title: "Docker & Kubernetes – Tag 43 bis 49: Port-Mapping, Compose, Dockerfile
 date: 2026-12-01
 tags: [docker, docker-compose, dockerfile, python, flask, kubernetes, pods, deployments, kubectl, devops]
 ---
+{% raw %}
 
 # Docker & Kubernetes – Tag 43 bis 49
 
@@ -1180,3 +1181,4 @@ kubectl delete svc nginx-service
 ## Fazit
 
 Dieser Abschnitt führt von einzelnen Containern zur **Orchestrierung**: **Port-Mapping** macht Dienste erreichbar (Tag 43), **Compose** beschreibt ganze Anwendungen als Code (Tag 44, 46), ein sauberes **Dockerfile** und systematische Fehlersuche (Tag 45, 47) liefern verlässliche Images. **Kubernetes** hebt das Prinzip auf Cluster-Ebene: **Pods** als kleinste Einheit (Tag 48) und **Deployments** für Skalierung, Selbstheilung und Rolling Updates (Tag 49). Der rote Faden bleibt die **deklarative Beschreibung**: Man legt den gewünschten Zustand in YAML fest, das System stellt ihn her und hält ihn aufrecht.
+{% endraw %}

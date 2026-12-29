@@ -5,6 +5,7 @@ categories: [DevOps, DevSecOps & CI/CD]
 tags: [jenkins, devsecops, sonarqube, trivy, owasp-zap, docker, kubernetes, cicd, portfolio-blueprint]
 mermaid: true
 ---
+{% raw %}
 
 > **TL;DR:** This hands-on step-by-step guide walks you through building **Project 1** of the 2027 DevOps Portfolio Series: an end-to-end **Jenkins DevSecOps Pipeline** that enforces automated **Secret Scanning (Gitleaks)**, **SAST & Quality Gates (SonarQube)**, **Hardened Multi-Stage Container Builds**, **Image & SBOM Vulnerability Scanning (Trivy)**, and **Runtime DAST Scanning (OWASP ZAP)** before deploying to Kubernetes.
 > {: .prompt-info }
@@ -283,3 +284,4 @@ To prove to interviewers that your pipeline actually enforces security rather th
 
 > **Next in the Series:** **Project 2 Step-by-Step Guide: GitOps Control Plane on EKS with Argo CD (App-of-Apps Pattern)** — where we take the verified container image from this Jenkins pipeline and deploy it declaratively into Kubernetes with automated drift self-healing.
 > {: .prompt-tip }
+{% endraw %}

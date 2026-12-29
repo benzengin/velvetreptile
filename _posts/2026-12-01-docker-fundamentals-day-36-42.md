@@ -3,6 +3,7 @@ title: "Docker Fundamentals – Tag 36 bis 42: Container, Images, exec, Dockerfi
 date: 2026-12-01
 tags: [docker, container, images, dockerfile, netzwerk, devops, nginx]
 ---
+{% raw %}
 
 # Docker Fundamentals – Tag 36 bis 42
 
@@ -812,3 +813,4 @@ docker run -d --network none alpine sleep 3600   # komplett isoliert
 ## Fazit
 
 Mit diesen sieben Tagen sind die Docker-Grundlagen abgedeckt: **Container starten** und verwalten (Tag 36), **Dateien austauschen** (Tag 37), **Images beziehen** (Tag 38), **Images erzeugen**, zuerst per `commit` (Tag 39) und professionell per **Dockerfile** (Tag 41), **in Container hineinschauen** mit `exec` (Tag 40) und **Container vernetzen** (Tag 42). Die wichtigsten Grundsätze: Container sind **kurzlebig**, dauerhafte Daten gehören in **Volumes**, Images werden **reproduzierbar per Dockerfile** gebaut, und Container, die miteinander sprechen sollen, gehören in ein **benutzerdefiniertes Netzwerk**.
+{% endraw %}
