@@ -1,4 +1,5 @@
 ---
+{% raw %}
 title: "GitOps on AWS EKS with Helm and Argo CD"
 date: 2026-12-23 09:00:00 +0100
 categories: [DevOps, Kubernetes]
@@ -1881,7 +1882,6 @@ spec:
 ```
 
 Create `templates/service.yaml`:
-{% raw %}
 ```yaml
 apiVersion: v1
 kind: Service
@@ -1895,7 +1895,6 @@ spec:
     - port: {{ .Values.service.port }}
       targetPort: 80
 ```
-{% endraw %}
 Validate the chart:
 
 ```bash
@@ -2165,3 +2164,4 @@ That is the foundation of a reliable GitOps workflow.
 *Happy learning, and keep building!* 🚀
 
 #Kubernetes #AWS #EKS #DevOps #GitOps #ArgoCD #Helm #CloudNative #PlatformEngineering #CI_CD
+{% endraw %}
