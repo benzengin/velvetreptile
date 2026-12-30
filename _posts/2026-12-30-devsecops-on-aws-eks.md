@@ -1,12 +1,11 @@
 ---
-{% raw %}
 title: "DevSecOps: Build and Operate an End-to-End CI/CD Platform on AWS EKS"
 date: 2026-12-30 07:00:00 +0100
 categories: [DevOps, DevSecOps, Kubernetes]
 tags: [devsecops, aws, eks, kubernetes, terraform, github-actions, docker, argocd, gitops, cicd, security]
 description: "A practical, enterprise-oriented guide to building, securing, deploying, and operating an end-to-end CI/CD platform on Amazon EKS."
 ---
-
+{% raw %}
 # DevSecOps: Build and Operate an End-to-End CI/CD Platform on AWS EKS
 
 Modern software delivery is no longer just about writing code and deploying applications. Engineering teams must build reliable delivery pipelines, provision infrastructure automatically, protect application workloads, and continuously monitor production environments.
